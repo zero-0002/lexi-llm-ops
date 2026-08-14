@@ -7,9 +7,7 @@ __pycache__/
 env/
 venv/
 ENV/
-.env
 .env.secrets
-.env.local
 .cursor/
 .motia/
 
@@ -40,7 +38,6 @@ celery_*.log
 *_test_*.csv
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -73,3 +70,4 @@ qdrant_storage/
 branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
+config.bat
