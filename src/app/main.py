@@ -291,6 +291,8 @@ app_logger.info(
 if __name__ == "__main__":
     import uvicorn
     
+import utils.transport
+import utils.session
     app_logger.info(
         "Starting uvicorn server",
         extra={
